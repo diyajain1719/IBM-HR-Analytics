@@ -16,11 +16,11 @@ The company is experiencing a 16.12% attrition rate, resulting in:
 **Goal**: Identify key factors driving attrition and provide actionable insights for retention.
 
 **🛠️ Tools & Technologies**
-•	Power BI Desktop: Dashboard development and data visualization
-•	Power Query: Data cleaning and transformation
-•	DAX: KPI calculations and analytical measures
-•	Data Modeling: Star schema design
-•	Microsoft Excel / CSV: Dataset handling
+-	Power BI Desktop: Dashboard development and data visualization
+-   Power Query: Data cleaning and transformation
+-	DAX: KPI calculations and analytical measures
+-	Data Modeling: Star schema design
+-	Microsoft Excel / CSV: Dataset handling
 
 **📈 Key Insights**
 
@@ -73,13 +73,13 @@ The company is experiencing a 16.12% attrition rate, resulting in:
 **Data Preparation**
 
 The following data preparation activities were performed:
-•	Corrected column data types.
-•	Checked missing and duplicate records.
-•	Removed unnecessary constant columns.
-•	Created an AttritionFlag column.
-•	Created a TenureBand column.
-•	Prepared dimension and fact tables.
-•	Established relationships between tables.
+-	Corrected column data types.
+-	Checked missing and duplicate records.
+-	Removed unnecessary constant columns.
+-	Created an AttritionFlag column.
+-	Created a TenureBand column.
+-  Prepared dimension and fact tables.
+-  Established relationships between tables.
 
 **Key KPIs**
 
@@ -96,12 +96,12 @@ The dashboard focuses on the following KPIs:
 **DAX Measures**
 
 DAX was used to create analytical measures using:
-•	SUM
-•	CALCULATE
-•	DIVIDE
-•	DISTINCTCOUNT
-•	AVERAGE
-•	RANKX
+-	SUM
+-  CALCULATE
+-	DIVIDE
+-	DISTINCTCOUNT
+-	AVERAGE
+-	RANKX
 
 **Dashboard Preview**
 
