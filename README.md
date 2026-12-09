@@ -104,7 +104,7 @@ DAX was used to create analytical measures using:
 -	RANKX
 
 **Dashboard Preview**
-
+![IBM HR Dashboard](Screenshots/Screenshot 2026-12-09 095602.png)
 
 
 **How to Run the Project**
